@@ -1,7 +1,7 @@
 ![image](https://github.com/sjperalta/cqrs-microservices-curse/assets/122115892/316c3727-df9a-4438-95f2-b03e5b3348d3)
 
 
-## CQRS Command Query Responsibility Segregation.
+## Introducción
 Es un patrón arquitectónico de software que separa la responsabilidad de manejar las operaciones de lectura y escritura en una aplicación.
 
 Tradicionalmente, en una arquitectura típica de aplicaciones, se utilizan el mismo conjunto de objetos y modelos para manejar tanto las operaciones de lectura como las de escritura. Sin embargo, a medida que la complejidad de la aplicación aumenta, se vuelve desafiante manejar eficientemente ambos tipos de operaciones utilizando un único modelo.
