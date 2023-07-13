@@ -26,7 +26,7 @@ Al separar las preocupaciones de lectura y escritura, CQRS permite el desarrollo
 
 Es importante tener en cuenta que CQRS no es una solución universal y debe aplicarse de manera prudente en función de la complejidad y los requisitos específicos de una aplicación. A menudo se utiliza en combinación con el enfoque de Event Sourcing y arquitecturas basadas en eventos para mejorar aún más los beneficios de la separación de operaciones de lectura y escritura.
 
-## Ejemplo:
+## Ejemplo
 ¡Por supuesto! Aquí tienes el ejemplo traducido de cómo implementar CQRS en una aplicación .NET Core utilizando la biblioteca MediatR:
 
 Primero, debes instalar el paquete NuGet de MediatR en tu proyecto .NET Core:
