@@ -6,3 +6,5 @@
 6. [Git](https://git-scm.com/downloads)
 7. [SQL server junto con Management Studio](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
 8. [RabbitMQ](https://www.rabbitmq.com/install-windows.html)
+9. [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
+10. Crear una cuenta gratuita en Azure.
