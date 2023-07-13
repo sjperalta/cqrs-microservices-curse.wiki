@@ -162,3 +162,6 @@ A nivel general la aplicacion constara de 3 microservicios.
    Para habilitar la comunicación entre microservicios, puedes utilizar técnicas como APIs HTTP, colas de mensajes o gRPC, según tus requisitos. Implementa mecanismos de comunicación que permitan la interacción entre los microservicios cuando sea necesario.
 
 Ten en cuenta que este es un ejemplo simplificado y puede que no cubra todos los aspectos de una aplicación de microservicios completa. Además, deberás implementar el acceso a la base de datos, manejar la validación de datos y configurar los componentes de infraestructura necesarios, como colas de mensajes o descubrimiento de servicios, según tus necesidades específicas.
+
+
+Ejemplo aplicación completa. [Bank App](https://github.com/sjperalta/bank-loan-app)
