@@ -1,6 +1,8 @@
 ## Introducción
 RabbitMQ es un sistema de mensajería de código abierto ampliamente utilizado que implementa el protocolo Advanced Message Queuing Protocol (AMQP). Actúa como intermediario entre los productores de mensajes y los consumidores, permitiendo una comunicación asíncrona y basada en eventos entre aplicaciones distribuidas.
 
+![image](https://github.com/sjperalta/cqrs-microservices-curse/assets/122115892/763665ce-879f-4a87-95d3-e4a58f365ea9)
+
 Aquí tienes algunos conceptos clave relacionados con RabbitMQ:
 
 1. Colas (Queues): Las colas son los componentes fundamentales de RabbitMQ. Sirven como puntos de almacenamiento temporal para los mensajes enviados por los productores hasta que los consumidores los reciben y procesan. RabbitMQ almacena los mensajes en colas y los entrega en orden a los consumidores registrados.
