@@ -1,22 +1,22 @@
-Certainly! I can provide you with a simplified example of a microservice application using .NET Core, CQRS, and the tables you mentioned. Please note that this example focuses on demonstrating the integration of CQRS into a microservice architecture, and it may not include all the necessary error handling or validations for a production-ready application. Here's the basic structure:
+A nivel general la aplicacion constara de 3 microservicios.
 
-1. Customer Microservice:
+1. Microservicio de Clientes:
 
-   - Create a new .NET Core solution and project for the Customer microservice:
+   - Crea una nueva solución y proyecto de .NET Core para el microservicio de Clientes:
      ```
-     dotnet new sln -n MySolution
-     dotnet new webapi -n CustomerService
-     dotnet sln add CustomerService
+     dotnet new sln -n MiSolucion
+     dotnet new webapi -n ServicioClientes
+     dotnet sln add ServicioClientes
      ```
 
-   - Install the required NuGet packages:
+   - Instala los paquetes NuGet necesarios:
      ```
-     cd CustomerService
+     cd ServicioClientes
      dotnet add package MediatR
      dotnet add package AutoMapper.Extensions.Microsoft.DependencyInjection
      ```
 
-   - Define the Customer domain model and commands:
+   - Define el modelo de dominio y los comandos de Cliente:
 
      ```csharp
      // Models/Customer.cs
@@ -36,7 +36,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Implement the Customer command handler:
+   - Implementa el controlador de comandos de Cliente:
 
      ```csharp
      // Handlers/CreateCustomerCommandHandler.cs
@@ -44,7 +44,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      {
          public async Task<int> Handle(CreateCustomerCommand command, CancellationToken cancellationToken)
          {
-             // Implement your logic to create a customer in the database
+             // Implementa tu lógica para crear un cliente en la base de datos
              var customerId = ...;
 
              return customerId;
@@ -52,17 +52,17 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Create the necessary controllers and configure the MediatR in the `Startup.cs` file.
+   - Crea los controladores necesarios y configura MediatR en el archivo `Startup.cs`.
 
-2. Account Microservice and Transaction Microservice:
+2. Microservicio de Cuentas y Microservicio de Transacciones:
 
-   Follow a similar approach as the Customer microservice to create separate projects for the Account microservice and Transaction microservice. Define the domain models, commands, and handlers for each microservice based on their respective tables.
+   Sigue un enfoque similar al microservicio de Clientes para crear proyectos separados para el microservicio de Cuentas y el microservicio de Transacciones. Define los modelos de dominio, comandos y controladores para cada microservicio en función de sus respectivas tablas.
 
-3. Loan Microservice:
+3. Microservicio de Préstamos:
 
-   - Create a new project for the Loan microservice following the previous steps.
+   - Crea un nuevo proyecto para el microservicio de Préstamos siguiendo los pasos anteriores.
 
-   - Define the Loan domain model and commands:
+   - Define el modelo de dominio y los comandos de Préstamo:
 
      ```csharp
      // Models/Loan.cs
@@ -86,7 +86,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Implement the Loan command handler:
+   - Implementa el controlador de comandos de Préstamo:
 
      ```csharp
      // Handlers/CreateLoanCommandHandler.cs
@@ -94,7 +94,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      {
          public async Task<int> Handle(CreateLoanCommand command, CancellationToken cancellationToken)
          {
-             // Implement your logic to create a loan in the database
+             // Implementa tu lógica para crear un préstamo en la base de datos
              var loanId = ...;
 
              return loanId;
@@ -102,13 +102,13 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Create the necessary controllers and configure the MediatR in the `Startup.cs` file.
+   - Crea los controladores necesarios y configura MediatR en el archivo `Startup.cs`.
 
-4. Loan Schedule Microservice:
+4. Microservicio de Programa de Pagos de Préstamos:
 
-   - Create a new project for the Loan Schedule microservice following the previous steps.
+   - Crea un nuevo proyecto para el microservicio de Programa de Pagos de Préstamos siguiendo los pasos anteriores.
 
-   - Define the Loan Schedule domain model and commands:
+   - Define el modelo de dominio y los comandos de Programa de Pagos de Préstamos:
 
      ```csharp
      // Models/LoanSchedule.cs
@@ -137,7 +137,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Implement the Loan Schedule command handler:
+   - Implementa el controlador de comandos de Programa de Pagos de Préstamos:
 
      ```csharp
      // Handlers/CreateLoanScheduleCommandHandler.cs
@@ -145,7 +145,7 @@ Certainly! I can provide you with a simplified example of a microservice applica
      {
          public async Task<int> Handle(CreateLoanScheduleCommand command, CancellationToken cancellationToken)
          {
-             // Implement your logic to create a loan schedule in the database
+             // Implementa tu lógica para crear un programa de pagos de préstamos en la base de datos
              var loanScheduleId = ...;
 
              return loanScheduleId;
@@ -153,12 +153,12 @@ Certainly! I can provide you with a simplified example of a microservice applica
      }
      ```
 
-   - Create the necessary controllers and configure the MediatR in the `Startup.cs` file.
+   - Crea los controladores necesarios y configura MediatR en el archivo `Startup.cs`.
 
-5. Implement the necessary repositories and data access logic for each microservice.
+5. Implementa los repositorios necesarios y la lógica de acceso a datos para cada microservicio.
 
-6. Configure communication between microservices:
+6. Configura la comunicación entre microservicios:
 
-   To enable communication between microservices, you can use techniques such as HTTP APIs, message queues, or gRPC, depending on your requirements. Implement communication mechanisms to allow interaction between the microservices when necessary.
+   Para habilitar la comunicación entre microservicios, puedes utilizar técnicas como APIs HTTP, colas de mensajes o gRPC, según tus requisitos. Implementa mecanismos de comunicación que permitan la interacción entre los microservicios cuando sea necesario.
 
-Please note that this is a simplified example and may not cover all aspects of a complete microservice application. Additionally, you will need to implement database access, handle data validation, and configure any necessary infrastructure components like message queues or service discovery based on your specific needs.
+Ten en cuenta que este es un ejemplo simplificado y puede que no cubra todos los aspectos de una aplicación de microservicios completa. Además, deberás implementar el acceso a la base de datos, manejar la validación de datos y configurar los componentes de infraestructura necesarios, como colas de mensajes o descubrimiento de servicios, según tus necesidades específicas.
