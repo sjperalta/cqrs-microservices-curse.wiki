@@ -1,4 +1,5 @@
-Welcome to the cqrs-microservices-curse wiki!
+Bienvenido al curso de Microservicios con CQRS .NET core
 
+https://github.com/sjperalta/cqrs-microservices-curse/wiki/Requisitos-del-curso
 
-Introduccion a [Microservicios](https://github.com/sjperalta/cqrs-microservices-curse/wiki/Introducci%C3%B3n-a-CQRS): 
+Introducción a [Microservicios](https://github.com/sjperalta/cqrs-microservices-curse/wiki/Introducci%C3%B3n-a-CQRS): 
