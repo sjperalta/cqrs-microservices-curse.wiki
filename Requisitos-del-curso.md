@@ -5,3 +5,4 @@
 5. [Kubernetes](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/).
 6. [Git](https://git-scm.com/downloads)
 7. [SQL server junto con Management Studio](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
+8. [RabbitMQ](https://www.rabbitmq.com/install-windows.html)
