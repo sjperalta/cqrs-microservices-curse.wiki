@@ -1,3 +1,6 @@
+
+Recursos:
+https://hub.docker.com/_/microsoft-dotnet-sdk?ref=blog.christian-schou.dk
 Ejemplo de un archivo Dockerfile para uno de los microservicios (Microservicio de Clientes) en la aplicación:
 
 ```dockerfile
