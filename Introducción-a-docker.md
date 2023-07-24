@@ -16,6 +16,9 @@ RUN dotnet restore
 COPY . .
 RUN dotnet build -c Release --no-restore
 
+## Correr Docker compose
+
+
 # Publicar la aplicación
 RUN dotnet publish -c Release -o out --no-restore
 
@@ -44,6 +47,13 @@ Para utilizar este Dockerfile, sigue estos pasos:
    ```
    docker run -d -p 80:80 customer-service
    ```
+5. Ejecutar la herramienta docker compose
+``` docker-compose build ```
+``` docker-compose up```
+
+6. Pasar Parametros
+``` docker-compose run api batch```
+
 
    Esto iniciará un contenedor basado en la imagen que construiste y mapeará el puerto 80 del contenedor al puerto 80 de tu máquina local.
 
