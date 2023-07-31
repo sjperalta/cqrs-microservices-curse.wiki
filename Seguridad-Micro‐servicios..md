@@ -37,34 +37,48 @@ dotnet add package Ocelot
 
 ```json
 {
-  "Routes": [
-    {
-      "DownstreamPathTemplate": "/api/clientes/{customerId}",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "localhost",
-          "Port": 5001
-        }
-      ],
-      "UpstreamPathTemplate": "/api/clientes/{customerId}",
-      "UpstreamHttpMethod": [ "GET" ]
-    },
-    {
-      "DownstreamPathTemplate": "/api/prestamos",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "localhost",
-          "Port": 5002
-        }
-      ],
-      "UpstreamPathTemplate": "/api/prestamos",
-      "UpstreamHttpMethod": [ "GET", "POST" ]
+  "Ocelot": {
+    "Routes": [
+      {
+        "DownstreamPathTemplate": "/api/transactions",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          {
+            "Host": "localhost",
+            "Port": 8080
+          }
+        ],
+        "UpstreamPathTemplate": "/transactions",
+        "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" ]
+      },
+      {
+        "DownstreamPathTemplate": "/api/transactions/{id}",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          {
+            "Host": "localhost",
+            "Port": 8080
+          }
+        ],
+        "UpstreamPathTemplate": "/transactions/{id}",
+        "UpstreamHttpMethod": [ "Get"]
+      },
+      {
+        "DownstreamPathTemplate": "/api/customers",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          {
+            "Host": "localhost",
+            "Port": 5002
+          }
+        ],
+        "UpstreamPathTemplate": "/customers",
+        "UpstreamHttpMethod": [ "Get", "Post", "Put", "Delete" ]
+      }
+    ],
+    "GlobalConfiguration": {
+      "BaseUrl": "https://localhost:8080"
     }
-  ],
-  "GlobalConfiguration": {
-    "BaseUrl": "http://localhost:5000"
   }
 }
 ```
